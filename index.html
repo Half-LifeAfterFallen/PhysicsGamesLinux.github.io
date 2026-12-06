@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#087eae" />
+  <meta name="description" content="A nostalgic community for Team Fortress 2, Garry's Mod and Source Filmmaker." />
+  <title>GamePortHub — Source Gaming Community</title>
+</head>
+<body>
+  <div class="sky-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="GamePortHub home">
+      <span class="brand-mark">15</span>
+      <span><strong>GamePortHub</strong><small>SOURCE GAMING COMMUNITY</small></span>
+    </a>
+    <div class="top-actions">
+      <span class="online-indicator"><i></i> COMMUNITY ONLINE</span>
+      <button class="glass-button compact" id="themeButton" type="button" title="Toggle night theme">☾</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar glass-panel">
+      <div class="sidebar-heading">COMMUNITY MENU</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" data-route="home" class="nav-link active"><span>⌂</span> Home</a>
+        <a href="#games" data-route="games" class="nav-link"><span>▣</span> Games</a>
+        <a href="#downloads" data-route="downloads" class="nav-link"><span>⇩</span> Downloads</a>
+        <a href="#forums" data-route="forums" class="nav-link"><span>▤</span> Forums</a>
+        <a href="#gallery" data-route="gallery" class="nav-link"><span>▧</span> Gallery</a>
+        <a href="#profile" data-route="profile" class="nav-link"><span>♙</span> My Profile</a>
+        <a href="#settings" data-route="settings" class="nav-link"><span>⚙</span> Settings</a>
+      </nav>
+      <div class="sidebar-card">
+        <div class="tiny-label">YOUR COMMUNITY</div>
+        <div class="mini-avatar">G</div>
+        <strong id="sidebarUsername">Guest Player</strong>
+        <small>Local demo profile</small>
+        <a href="#profile" class="text-link">Edit profile →</a>
+      </div>
+      <div class="sidebar-footer">A little piece of the<br>classic internet. <span>✦</span></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="breadcrumb"><span>GAMEPORTHUB</span><b>›</b><span id="currentSection">HOME</span></div>
+      <div id="page" aria-live="polite"></div>
+      <footer class="site-footer">
+        <span>GamePortHub © 2026</span>
+        <span>Made for the Source gaming community <b>✦</b></span>
+        <a href="#404" style="color:inherit">404 / lost page</a>
+      </footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/script.js"></script>
+</body>
+</html>
